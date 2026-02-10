@@ -1,0 +1,6909 @@
+[
+  {
+    "example_name": "RC_201.1",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 44.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 335.0,
+        "DUE_DATE": 455.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 537.0,
+        "DUE_DATE": 657.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 375.0,
+        "DUE_DATE": 495.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 146.0,
+        "DUE_DATE": 266.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 92.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 149.0,
+        "DUE_DATE": 269.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 90.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 194.0,
+        "DUE_DATE": 314.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 246.0,
+        "DUE_DATE": 366.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 165.0,
+        "DUE_DATE": 285.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 80.0,
+        "DUE_DATE": 200.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 440.0,
+        "DUE_DATE": 560.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 326.0,
+        "DUE_DATE": 446.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 397.0,
+        "DUE_DATE": 517.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 39.0,
+        "DUE_DATE": 159.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 11.0,
+        "DUE_DATE": 131.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 41.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 566.0,
+        "DUE_DATE": 686.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 64.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 268.0,
+        "DUE_DATE": 388.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 268.0,
+        "DUE_DATE": 388.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 31.0,
+        "READY_TIME": 105.0,
+        "DUE_DATE": 225.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 23.0,
+        "READY_TIME": 344.0,
+        "DUE_DATE": 464.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      }
+    ]
+  },
+  {
+    "example_name": "RC_201.2",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 371.0,
+        "DUE_DATE": 491.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 519.0,
+        "DUE_DATE": 639.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 653.0,
+        "DUE_DATE": 773.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 703.0,
+        "DUE_DATE": 823.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 62.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 278.0,
+        "DUE_DATE": 398.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 217.0,
+        "DUE_DATE": 337.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 599.0,
+        "DUE_DATE": 719.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 258.0,
+        "DUE_DATE": 378.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 167.0,
+        "DUE_DATE": 287.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 191.0,
+        "DUE_DATE": 311.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 612.0,
+        "DUE_DATE": 732.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 55.0,
+        "READY_TIME": 241.0,
+        "DUE_DATE": 361.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 60.0,
+        "DUE_DATE": 180.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 645.0,
+        "DUE_DATE": 765.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 47.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 822.0,
+        "DUE_DATE": 942.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 355.0,
+        "DUE_DATE": 475.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 21.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 349.0,
+        "DUE_DATE": 469.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 12.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 359.0,
+        "DUE_DATE": 479.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 359.0,
+        "DUE_DATE": 479.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 719.0,
+        "DUE_DATE": 839.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 53.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 14.0,
+        "DUE_DATE": 134.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 61.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 808.0,
+        "DUE_DATE": 928.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 56.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 100.0,
+        "DUE_DATE": 220.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 4.0,
+        "YCOORD": 18.0,
+        "READY_TIME": 547.0,
+        "DUE_DATE": 667.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 308.0,
+        "DUE_DATE": 428.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      }
+    ]
+  },
+  {
+    "example_name": "RC_201.3",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 673.0,
+        "DUE_DATE": 793.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 152.0,
+        "DUE_DATE": 272.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 471.0,
+        "DUE_DATE": 591.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 644.0,
+        "DUE_DATE": 764.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 73.0,
+        "DUE_DATE": 193.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 388.0,
+        "DUE_DATE": 508.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 300.0,
+        "DUE_DATE": 420.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 367.0,
+        "DUE_DATE": 487.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 223.0,
+        "DUE_DATE": 343.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 255.0,
+        "DUE_DATE": 375.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 657.0,
+        "DUE_DATE": 777.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 43.0,
+        "DUE_DATE": 163.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 557.0,
+        "DUE_DATE": 677.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 64.0,
+        "DUE_DATE": 184.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 33.0,
+        "DUE_DATE": 153.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 574.0,
+        "DUE_DATE": 694.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 37.0,
+        "DUE_DATE": 157.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 489.0,
+        "DUE_DATE": 609.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 375.0,
+        "DUE_DATE": 495.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 601.0,
+        "DUE_DATE": 721.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 694.0,
+        "DUE_DATE": 814.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 157.0,
+        "DUE_DATE": 277.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 69.0,
+        "READY_TIME": 810.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 286.0,
+        "DUE_DATE": 406.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 56.0,
+        "READY_TIME": 365.0,
+        "DUE_DATE": 485.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 6.0,
+        "YCOORD": 68.0,
+        "READY_TIME": 352.0,
+        "DUE_DATE": 472.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 27.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 152.0,
+        "DUE_DATE": 272.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 24.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 260.0,
+        "DUE_DATE": 380.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 54.0,
+        "READY_TIME": 562.0,
+        "DUE_DATE": 682.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 29
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 172.0,
+        "DUE_DATE": 292.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 30
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 67.0,
+        "READY_TIME": 810.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 31
+      }
+    ]
+  },
+  {
+    "example_name": "RC_201.4",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 195.0,
+        "DUE_DATE": 315.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 35.0,
+        "DUE_DATE": 155.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 174.0,
+        "DUE_DATE": 294.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 254.0,
+        "DUE_DATE": 374.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 215.0,
+        "DUE_DATE": 335.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 201.0,
+        "DUE_DATE": 321.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 681.0,
+        "DUE_DATE": 801.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 784.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 529.0,
+        "DUE_DATE": 649.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 87.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 621.0,
+        "DUE_DATE": 741.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 487.0,
+        "DUE_DATE": 607.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 329.0,
+        "DUE_DATE": 449.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 58.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 376.0,
+        "DUE_DATE": 496.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 105.0,
+        "DUE_DATE": 225.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 732.0,
+        "DUE_DATE": 852.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 72.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 507.0,
+        "DUE_DATE": 627.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 175.0,
+        "DUE_DATE": 295.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 50.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 557.0,
+        "DUE_DATE": 677.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 782.0,
+        "DUE_DATE": 902.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 42.0,
+        "DUE_DATE": 162.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 232.0,
+        "DUE_DATE": 352.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 23.0,
+        "YCOORD": 3.0,
+        "READY_TIME": 764.0,
+        "DUE_DATE": 884.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 29.0,
+        "READY_TIME": 395.0,
+        "DUE_DATE": 515.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 713.0,
+        "DUE_DATE": 833.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 48.0,
+        "READY_TIME": 392.0,
+        "DUE_DATE": 512.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      }
+    ]
+  },
+  {
+    "example_name": "RC_202.1",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 44.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 335.0,
+        "DUE_DATE": 455.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 254.0,
+        "DUE_DATE": 374.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 537.0,
+        "DUE_DATE": 657.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 905.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 375.0,
+        "DUE_DATE": 495.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 891.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 146.0,
+        "DUE_DATE": 266.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 92.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 149.0,
+        "DUE_DATE": 269.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 90.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 194.0,
+        "DUE_DATE": 314.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 246.0,
+        "DUE_DATE": 366.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 899.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 87.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 621.0,
+        "DUE_DATE": 741.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 80.0,
+        "DUE_DATE": 200.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 902.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 440.0,
+        "DUE_DATE": 560.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 72.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 326.0,
+        "DUE_DATE": 446.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 50.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 557.0,
+        "DUE_DATE": 677.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 397.0,
+        "DUE_DATE": 517.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 39.0,
+        "DUE_DATE": 159.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 41.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 566.0,
+        "DUE_DATE": 686.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 268.0,
+        "DUE_DATE": 388.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 47.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 822.0,
+        "DUE_DATE": 942.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 29.0,
+        "READY_TIME": 395.0,
+        "DUE_DATE": 515.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 23.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 21.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 349.0,
+        "DUE_DATE": 469.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 12.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 359.0,
+        "DUE_DATE": 479.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 713.0,
+        "DUE_DATE": 833.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 29
+      },
+      {
+        "XCOORD": 53.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 14.0,
+        "DUE_DATE": 134.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 30
+      },
+      {
+        "XCOORD": 61.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 808.0,
+        "DUE_DATE": 928.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 31
+      },
+      {
+        "XCOORD": 56.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 929.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 32
+      }
+    ]
+  },
+  {
+    "example_name": "RC_202.2",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 911.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 919.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 910.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 909.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 195.0,
+        "DUE_DATE": 315.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 174.0,
+        "DUE_DATE": 294.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 255.0,
+        "DUE_DATE": 375.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 37.0,
+        "DUE_DATE": 157.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 105.0,
+        "DUE_DATE": 225.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 48.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 932.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 54.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 934.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 308.0,
+        "DUE_DATE": 428.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      }
+    ]
+  },
+  {
+    "example_name": "RC_202.3",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 388.0,
+        "DUE_DATE": 508.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 367.0,
+        "DUE_DATE": 487.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 653.0,
+        "DUE_DATE": 773.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 703.0,
+        "DUE_DATE": 823.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 201.0,
+        "DUE_DATE": 321.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 681.0,
+        "DUE_DATE": 801.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 784.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 43.0,
+        "DUE_DATE": 163.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 909.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 62.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 278.0,
+        "DUE_DATE": 398.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 64.0,
+        "DUE_DATE": 184.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 329.0,
+        "DUE_DATE": 449.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 58.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 376.0,
+        "DUE_DATE": 496.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 33.0,
+        "DUE_DATE": 153.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 574.0,
+        "DUE_DATE": 694.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 489.0,
+        "DUE_DATE": 609.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 599.0,
+        "DUE_DATE": 719.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 782.0,
+        "DUE_DATE": 902.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 167.0,
+        "DUE_DATE": 287.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 191.0,
+        "DUE_DATE": 311.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 11.0,
+        "DUE_DATE": 131.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 64.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 268.0,
+        "DUE_DATE": 388.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 612.0,
+        "DUE_DATE": 732.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 55.0,
+        "READY_TIME": 241.0,
+        "DUE_DATE": 361.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 922.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 645.0,
+        "DUE_DATE": 765.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 23.0,
+        "YCOORD": 3.0,
+        "READY_TIME": 764.0,
+        "DUE_DATE": 884.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 355.0,
+        "DUE_DATE": 475.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      }
+    ]
+  },
+  {
+    "example_name": "RC_202.4",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 644.0,
+        "DUE_DATE": 764.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 371.0,
+        "DUE_DATE": 491.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 519.0,
+        "DUE_DATE": 639.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 917.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 35.0,
+        "DUE_DATE": 155.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 657.0,
+        "DUE_DATE": 777.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 217.0,
+        "DUE_DATE": 337.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 925.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 375.0,
+        "DUE_DATE": 495.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 601.0,
+        "DUE_DATE": 721.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 907.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 694.0,
+        "DUE_DATE": 814.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 258.0,
+        "DUE_DATE": 378.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 157.0,
+        "DUE_DATE": 277.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 69.0,
+        "READY_TIME": 810.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 286.0,
+        "DUE_DATE": 406.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 892.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 56.0,
+        "READY_TIME": 365.0,
+        "DUE_DATE": 485.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 6.0,
+        "YCOORD": 68.0,
+        "READY_TIME": 352.0,
+        "DUE_DATE": 472.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 27.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 935.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 31.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 24.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 260.0,
+        "DUE_DATE": 380.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 359.0,
+        "DUE_DATE": 479.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 937.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 4.0,
+        "YCOORD": 18.0,
+        "READY_TIME": 547.0,
+        "DUE_DATE": 667.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 935.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 67.0,
+        "READY_TIME": 810.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      }
+    ]
+  },
+  {
+    "example_name": "RC_203.1",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 388.0,
+        "DUE_DATE": 508.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 367.0,
+        "DUE_DATE": 487.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 62.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 278.0,
+        "DUE_DATE": 398.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 329.0,
+        "DUE_DATE": 449.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 58.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 376.0,
+        "DUE_DATE": 496.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 217.0,
+        "DUE_DATE": 337.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 923.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 191.0,
+        "DUE_DATE": 311.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 11.0,
+        "DUE_DATE": 131.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 157.0,
+        "DUE_DATE": 277.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 31.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 21.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 917.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 24.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 260.0,
+        "DUE_DATE": 380.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 945.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 937.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 53.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 14.0,
+        "DUE_DATE": 134.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 935.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      }
+    ]
+  },
+  {
+    "example_name": "RC_203.2",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 919.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 644.0,
+        "DUE_DATE": 764.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 44.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 909.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 905.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 375.0,
+        "DUE_DATE": 495.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 201.0,
+        "DUE_DATE": 321.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 657.0,
+        "DUE_DATE": 777.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 43.0,
+        "DUE_DATE": 163.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 909.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 64.0,
+        "DUE_DATE": 184.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 33.0,
+        "DUE_DATE": 153.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 440.0,
+        "DUE_DATE": 560.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 925.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 931.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 599.0,
+        "DUE_DATE": 719.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 50.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 557.0,
+        "DUE_DATE": 677.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 923.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 910.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 41.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 566.0,
+        "DUE_DATE": 686.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 612.0,
+        "DUE_DATE": 732.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 69.0,
+        "READY_TIME": 810.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 55.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 924.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 922.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 268.0,
+        "DUE_DATE": 388.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 937.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 29.0,
+        "READY_TIME": 395.0,
+        "DUE_DATE": 515.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 29
+      },
+      {
+        "XCOORD": 12.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 359.0,
+        "DUE_DATE": 479.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 30
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 897.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 31
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 67.0,
+        "READY_TIME": 810.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 32
+      }
+    ]
+  },
+  {
+    "example_name": "RC_203.3",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 371.0,
+        "DUE_DATE": 491.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 519.0,
+        "DUE_DATE": 639.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 917.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 653.0,
+        "DUE_DATE": 773.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 703.0,
+        "DUE_DATE": 823.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 784.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 891.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 146.0,
+        "DUE_DATE": 266.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 92.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 894.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 90.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 897.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 246.0,
+        "DUE_DATE": 366.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 899.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 87.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 898.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 80.0,
+        "DUE_DATE": 200.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 902.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 911.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 72.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 916.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 375.0,
+        "DUE_DATE": 495.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 782.0,
+        "DUE_DATE": 902.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 907.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 167.0,
+        "DUE_DATE": 287.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 64.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 268.0,
+        "DUE_DATE": 388.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 645.0,
+        "DUE_DATE": 765.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 892.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 23.0,
+        "YCOORD": 3.0,
+        "READY_TIME": 764.0,
+        "DUE_DATE": 884.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 56.0,
+        "READY_TIME": 365.0,
+        "DUE_DATE": 485.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      },
+      {
+        "XCOORD": 6.0,
+        "YCOORD": 68.0,
+        "READY_TIME": 352.0,
+        "DUE_DATE": 472.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 29
+      },
+      {
+        "XCOORD": 47.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 822.0,
+        "DUE_DATE": 942.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 30
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 23.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 31
+      },
+      {
+        "XCOORD": 61.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 808.0,
+        "DUE_DATE": 928.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 32
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 48.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 932.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 33
+      },
+      {
+        "XCOORD": 56.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 929.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 34
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 54.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 934.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 35
+      },
+      {
+        "XCOORD": 4.0,
+        "YCOORD": 18.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 901.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 36
+      }
+    ]
+  },
+  {
+    "example_name": "RC_203.4",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 911.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 910.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 909.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 195.0,
+        "DUE_DATE": 315.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 174.0,
+        "DUE_DATE": 294.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 908.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 911.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 37.0,
+        "DUE_DATE": 157.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 912.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 934.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 910.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 27.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 935.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 308.0,
+        "DUE_DATE": 428.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      }
+    ]
+  },
+  {
+    "example_name": "RC_204.1",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 911.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 919.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 910.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 909.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 916.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 367.0,
+        "DUE_DATE": 487.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 653.0,
+        "DUE_DATE": 773.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 908.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 909.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 915.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 784.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 905.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 906.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 909.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 62.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 278.0,
+        "DUE_DATE": 398.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 913.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 909.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 58.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 919.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 916.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 911.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 217.0,
+        "DUE_DATE": 337.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 912.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 912.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 911.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 931.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 782.0,
+        "DUE_DATE": 902.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 29
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 923.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 30
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 934.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 31
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 940.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 32
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 157.0,
+        "DUE_DATE": 277.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 33
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 69.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 34
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 910.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 35
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 645.0,
+        "DUE_DATE": 765.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 36
+      },
+      {
+        "XCOORD": 23.0,
+        "YCOORD": 3.0,
+        "READY_TIME": 764.0,
+        "DUE_DATE": 884.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 37
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 56.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 917.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 38
+      },
+      {
+        "XCOORD": 6.0,
+        "YCOORD": 68.0,
+        "READY_TIME": 352.0,
+        "DUE_DATE": 472.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 39
+      },
+      {
+        "XCOORD": 47.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 942.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 40
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 937.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 41
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 937.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 42
+      },
+      {
+        "XCOORD": 53.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 14.0,
+        "DUE_DATE": 134.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 43
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 54.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 934.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 44
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 67.0,
+        "READY_TIME": 810.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 45
+      }
+    ]
+  },
+  {
+    "example_name": "RC_204.2",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 644.0,
+        "DUE_DATE": 764.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 371.0,
+        "DUE_DATE": 491.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 918.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 195.0,
+        "DUE_DATE": 315.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 917.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 174.0,
+        "DUE_DATE": 294.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 44.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 909.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 905.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 201.0,
+        "DUE_DATE": 321.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 911.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 925.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 375.0,
+        "DUE_DATE": 495.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 599.0,
+        "DUE_DATE": 719.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 50.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 931.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 923.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 907.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 929.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 938.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 41.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 936.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 892.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 27.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 935.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 31.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 21.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 917.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 12.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 359.0,
+        "DUE_DATE": 479.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 24.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 932.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 945.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 29
+      },
+      {
+        "XCOORD": 4.0,
+        "YCOORD": 18.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 901.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 30
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 935.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 31
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 308.0,
+        "DUE_DATE": 428.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 32
+      }
+    ]
+  },
+  {
+    "example_name": "RC_204.3",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 891.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 892.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 92.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 894.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 90.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 897.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 898.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 899.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 87.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 898.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 898.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 902.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 72.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 916.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 167.0,
+        "DUE_DATE": 287.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 910.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 64.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 268.0,
+        "DUE_DATE": 388.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 55.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 924.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 922.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 268.0,
+        "DUE_DATE": 388.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 29.0,
+        "READY_TIME": 395.0,
+        "DUE_DATE": 515.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 23.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 897.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 61.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 928.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 48.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 932.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 56.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 929.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      }
+    ]
+  },
+  {
+    "example_name": "RC_204.4",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 43.0,
+        "DUE_DATE": 186.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 62.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 308.0,
+        "DUE_DATE": 368.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 46.0,
+        "DUE_DATE": 201.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 339.0,
+        "DUE_DATE": 438.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 58.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 377.0,
+        "DUE_DATE": 494.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 33.0,
+        "DUE_DATE": 166.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 247.0,
+        "DUE_DATE": 307.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 214.0,
+        "DUE_DATE": 421.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 187.0,
+        "DUE_DATE": 247.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 55.0,
+        "READY_TIME": 191.0,
+        "DUE_DATE": 410.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 27.0,
+        "DUE_DATE": 507.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 53.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 14.0,
+        "DUE_DATE": 74.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 48.0,
+        "READY_TIME": 212.0,
+        "DUE_DATE": 692.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      }
+    ]
+  },
+  {
+    "example_name": "RC_205.1",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 43.0,
+        "DUE_DATE": 186.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 62.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 308.0,
+        "DUE_DATE": 368.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 46.0,
+        "DUE_DATE": 201.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 339.0,
+        "DUE_DATE": 438.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 58.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 377.0,
+        "DUE_DATE": 494.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 33.0,
+        "DUE_DATE": 166.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 247.0,
+        "DUE_DATE": 307.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 214.0,
+        "DUE_DATE": 421.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 187.0,
+        "DUE_DATE": 247.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 55.0,
+        "READY_TIME": 191.0,
+        "DUE_DATE": 410.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 27.0,
+        "DUE_DATE": 507.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 53.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 14.0,
+        "DUE_DATE": 74.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 48.0,
+        "READY_TIME": 212.0,
+        "DUE_DATE": 692.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      }
+    ]
+  },
+  {
+    "example_name": "RC_205.2",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 225.0,
+        "DUE_DATE": 285.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 683.0,
+        "DUE_DATE": 743.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 204.0,
+        "DUE_DATE": 264.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 204.0,
+        "DUE_DATE": 425.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 698.0,
+        "DUE_DATE": 827.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 44.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 306.0,
+        "DUE_DATE": 483.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 199.0,
+        "DUE_DATE": 428.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 494.0,
+        "DUE_DATE": 699.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 45.0,
+        "DUE_DATE": 525.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 383.0,
+        "DUE_DATE": 486.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 231.0,
+        "DUE_DATE": 291.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 37.0,
+        "DUE_DATE": 177.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 460.0,
+        "DUE_DATE": 539.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 273.0,
+        "DUE_DATE": 498.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 50.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 560.0,
+        "DUE_DATE": 673.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 342.0,
+        "DUE_DATE": 571.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 42.0,
+        "DUE_DATE": 522.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 623.0,
+        "DUE_DATE": 884.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 41.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 570.0,
+        "DUE_DATE": 681.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 69.0,
+        "READY_TIME": 780.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 675.0,
+        "DUE_DATE": 735.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 57.0,
+        "DUE_DATE": 537.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 298.0,
+        "DUE_DATE": 358.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 29.0,
+        "READY_TIME": 425.0,
+        "DUE_DATE": 485.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 56.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 20.0,
+        "DUE_DATE": 500.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 4.0,
+        "YCOORD": 18.0,
+        "READY_TIME": 516.0,
+        "DUE_DATE": 697.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      }
+    ]
+  },
+  {
+    "example_name": "RC_205.3",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 431.0,
+        "DUE_DATE": 911.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 30.0,
+        "DUE_DATE": 510.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 291.0,
+        "DUE_DATE": 771.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 40.0,
+        "DUE_DATE": 520.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 393.0,
+        "DUE_DATE": 502.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 120.0,
+        "DUE_DATE": 600.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 397.0,
+        "DUE_DATE": 457.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 43.0,
+        "DUE_DATE": 523.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 35.0,
+        "DUE_DATE": 366.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 609.0,
+        "DUE_DATE": 872.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 821.0,
+        "DUE_DATE": 881.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 349.0,
+        "DUE_DATE": 829.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 87.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 562.0,
+        "DUE_DATE": 799.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 307.0,
+        "DUE_DATE": 787.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 432.0,
+        "DUE_DATE": 665.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 38.0,
+        "DUE_DATE": 322.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 424.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 72.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 327.0,
+        "DUE_DATE": 807.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 25.0,
+        "DUE_DATE": 505.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 554.0,
+        "DUE_DATE": 767.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 842.0,
+        "DUE_DATE": 902.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 191.0,
+        "DUE_DATE": 310.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 11.0,
+        "DUE_DATE": 140.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 240.0,
+        "DUE_DATE": 451.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 23.0,
+        "YCOORD": 3.0,
+        "READY_TIME": 794.0,
+        "DUE_DATE": 854.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 56.0,
+        "READY_TIME": 366.0,
+        "DUE_DATE": 483.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 6.0,
+        "YCOORD": 68.0,
+        "READY_TIME": 382.0,
+        "DUE_DATE": 442.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 27.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 14.0,
+        "DUE_DATE": 494.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 31.0,
+        "READY_TIME": 19.0,
+        "DUE_DATE": 499.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 29
+      },
+      {
+        "XCOORD": 24.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 262.0,
+        "DUE_DATE": 377.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 30
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 611.0,
+        "DUE_DATE": 897.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 31
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 54.0,
+        "READY_TIME": 382.0,
+        "DUE_DATE": 862.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 32
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 14.0,
+        "DUE_DATE": 494.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 33
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 67.0,
+        "READY_TIME": 870.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 34
+      }
+    ]
+  },
+  {
+    "example_name": "RC_205.4",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 674.0,
+        "DUE_DATE": 734.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 401.0,
+        "DUE_DATE": 461.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 535.0,
+        "DUE_DATE": 622.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 138.0,
+        "DUE_DATE": 273.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 92.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 78.0,
+        "DUE_DATE": 339.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 90.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 132.0,
+        "DUE_DATE": 375.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 252.0,
+        "DUE_DATE": 359.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 50.0,
+        "DUE_DATE": 530.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 71.0,
+        "DUE_DATE": 208.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 655.0,
+        "DUE_DATE": 778.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 377.0,
+        "DUE_DATE": 857.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 531.0,
+        "DUE_DATE": 736.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 405.0,
+        "DUE_DATE": 465.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 629.0,
+        "DUE_DATE": 689.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 197.0,
+        "DUE_DATE": 257.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 39.0,
+        "DUE_DATE": 316.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 64.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 298.0,
+        "DUE_DATE": 358.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 613.0,
+        "DUE_DATE": 730.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 47.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 817.0,
+        "DUE_DATE": 942.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 332.0,
+        "DUE_DATE": 497.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 23.0,
+        "READY_TIME": 164.0,
+        "DUE_DATE": 644.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 21.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 310.0,
+        "DUE_DATE": 507.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 12.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 389.0,
+        "DUE_DATE": 449.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 311.0,
+        "DUE_DATE": 526.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 457.0,
+        "DUE_DATE": 937.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 61.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 789.0,
+        "DUE_DATE": 928.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 338.0,
+        "DUE_DATE": 398.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      }
+    ]
+  },
+  {
+    "example_name": "RC_206.1",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 43.0,
+        "DUE_DATE": 283.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 36.0,
+        "DUE_DATE": 276.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 33.0,
+        "DUE_DATE": 273.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      }
+    ]
+  },
+  {
+    "example_name": "RC_206.2",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 311.0,
+        "DUE_DATE": 551.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 459.0,
+        "DUE_DATE": 699.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 593.0,
+        "DUE_DATE": 833.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 44.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 275.0,
+        "DUE_DATE": 515.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 194.0,
+        "DUE_DATE": 434.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 477.0,
+        "DUE_DATE": 717.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 155.0,
+        "DUE_DATE": 395.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 315.0,
+        "DUE_DATE": 555.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 141.0,
+        "DUE_DATE": 381.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 621.0,
+        "DUE_DATE": 861.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 664.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 664.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 380.0,
+        "DUE_DATE": 620.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 266.0,
+        "DUE_DATE": 506.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 115.0,
+        "DUE_DATE": 355.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 337.0,
+        "DUE_DATE": 577.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 662.0,
+        "DUE_DATE": 902.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 42.0,
+        "DUE_DATE": 282.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 131.0,
+        "DUE_DATE": 371.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 11.0,
+        "DUE_DATE": 251.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 585.0,
+        "DUE_DATE": 825.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 172.0,
+        "DUE_DATE": 412.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 208.0,
+        "DUE_DATE": 448.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 23.0,
+        "YCOORD": 3.0,
+        "READY_TIME": 660.0,
+        "DUE_DATE": 900.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 47.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 702.0,
+        "DUE_DATE": 942.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 27.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 92.0,
+        "DUE_DATE": 332.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 31.0,
+        "READY_TIME": 45.0,
+        "DUE_DATE": 285.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 29.0,
+        "READY_TIME": 335.0,
+        "DUE_DATE": 575.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 23.0,
+        "READY_TIME": 284.0,
+        "DUE_DATE": 524.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 29
+      },
+      {
+        "XCOORD": 21.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 289.0,
+        "DUE_DATE": 529.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 30
+      },
+      {
+        "XCOORD": 12.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 299.0,
+        "DUE_DATE": 539.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 31
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 653.0,
+        "DUE_DATE": 893.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 32
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 659.0,
+        "DUE_DATE": 899.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 33
+      },
+      {
+        "XCOORD": 53.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 14.0,
+        "DUE_DATE": 254.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 34
+      },
+      {
+        "XCOORD": 56.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 40.0,
+        "DUE_DATE": 280.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 35
+      },
+      {
+        "XCOORD": 4.0,
+        "YCOORD": 18.0,
+        "READY_TIME": 487.0,
+        "DUE_DATE": 727.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 36
+      }
+    ]
+  },
+  {
+    "example_name": "RC_206.3",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 469.0,
+        "DUE_DATE": 709.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 86.0,
+        "DUE_DATE": 326.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 92.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 89.0,
+        "DUE_DATE": 329.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 90.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 134.0,
+        "DUE_DATE": 374.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 186.0,
+        "DUE_DATE": 426.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 105.0,
+        "DUE_DATE": 345.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 87.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 561.0,
+        "DUE_DATE": 801.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 51.0,
+        "DUE_DATE": 291.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 427.0,
+        "DUE_DATE": 667.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 62.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 218.0,
+        "DUE_DATE": 458.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 269.0,
+        "DUE_DATE": 509.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 58.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 316.0,
+        "DUE_DATE": 556.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 157.0,
+        "DUE_DATE": 397.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 72.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 447.0,
+        "DUE_DATE": 687.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 50.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 497.0,
+        "DUE_DATE": 737.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 198.0,
+        "DUE_DATE": 438.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 107.0,
+        "DUE_DATE": 347.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 39.0,
+        "DUE_DATE": 279.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 41.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 506.0,
+        "DUE_DATE": 746.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 64.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 208.0,
+        "DUE_DATE": 448.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 55.0,
+        "READY_TIME": 181.0,
+        "DUE_DATE": 421.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 27.0,
+        "DUE_DATE": 267.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 295.0,
+        "DUE_DATE": 535.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 48.0,
+        "READY_TIME": 332.0,
+        "DUE_DATE": 572.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      }
+    ]
+  },
+  {
+    "example_name": "RC_206.4",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 613.0,
+        "DUE_DATE": 853.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 92.0,
+        "DUE_DATE": 332.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 411.0,
+        "DUE_DATE": 651.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 584.0,
+        "DUE_DATE": 824.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 40.0,
+        "DUE_DATE": 280.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 328.0,
+        "DUE_DATE": 568.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 240.0,
+        "DUE_DATE": 480.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 307.0,
+        "DUE_DATE": 547.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 135.0,
+        "DUE_DATE": 375.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 163.0,
+        "DUE_DATE": 403.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 35.0,
+        "DUE_DATE": 275.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 114.0,
+        "DUE_DATE": 354.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 195.0,
+        "DUE_DATE": 435.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 643.0,
+        "DUE_DATE": 883.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 597.0,
+        "DUE_DATE": 837.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 497.0,
+        "DUE_DATE": 737.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 514.0,
+        "DUE_DATE": 754.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 37.0,
+        "DUE_DATE": 277.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 429.0,
+        "DUE_DATE": 669.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 45.0,
+        "DUE_DATE": 285.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 315.0,
+        "DUE_DATE": 555.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 541.0,
+        "DUE_DATE": 781.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 539.0,
+        "DUE_DATE": 779.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 634.0,
+        "DUE_DATE": 874.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 552.0,
+        "DUE_DATE": 792.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 97.0,
+        "DUE_DATE": 337.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 69.0,
+        "READY_TIME": 690.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 226.0,
+        "DUE_DATE": 466.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 56.0,
+        "READY_TIME": 305.0,
+        "DUE_DATE": 545.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 29
+      },
+      {
+        "XCOORD": 6.0,
+        "YCOORD": 68.0,
+        "READY_TIME": 292.0,
+        "DUE_DATE": 532.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 30
+      },
+      {
+        "XCOORD": 24.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 200.0,
+        "DUE_DATE": 440.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 31
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 299.0,
+        "DUE_DATE": 539.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 32
+      },
+      {
+        "XCOORD": 61.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 688.0,
+        "DUE_DATE": 928.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 33
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 54.0,
+        "READY_TIME": 502.0,
+        "DUE_DATE": 742.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 34
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 112.0,
+        "DUE_DATE": 352.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 35
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 248.0,
+        "DUE_DATE": 488.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 36
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 67.0,
+        "READY_TIME": 690.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 37
+      }
+    ]
+  },
+  {
+    "example_name": "RC_207.1",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 44.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 338.0,
+        "DUE_DATE": 451.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 205.0,
+        "DUE_DATE": 422.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 511.0,
+        "DUE_DATE": 682.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 158.0,
+        "DUE_DATE": 391.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 263.0,
+        "DUE_DATE": 606.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 45.0,
+        "DUE_DATE": 522.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 598.0,
+        "DUE_DATE": 883.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 348.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 509.0,
+        "DUE_DATE": 668.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 57.0,
+        "DUE_DATE": 664.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 92.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 68.0,
+        "DUE_DATE": 349.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 90.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 131.0,
+        "DUE_DATE": 376.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 114.0,
+        "DUE_DATE": 497.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 102.0,
+        "DUE_DATE": 347.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 87.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 564.0,
+        "DUE_DATE": 797.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 51.0,
+        "DUE_DATE": 673.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 462.0,
+        "DUE_DATE": 631.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 636.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 423.0,
+        "DUE_DATE": 576.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 72.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 471.0,
+        "DUE_DATE": 662.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 281.0,
+        "DUE_DATE": 490.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 380.0,
+        "DUE_DATE": 902.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 613.0,
+        "DUE_DATE": 894.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 29.0,
+        "DUE_DATE": 587.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 39.0,
+        "DUE_DATE": 353.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 64.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 112.0,
+        "DUE_DATE": 543.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 162.0,
+        "DUE_DATE": 493.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 23.0,
+        "YCOORD": 3.0,
+        "READY_TIME": 360.0,
+        "DUE_DATE": 900.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 29.0,
+        "READY_TIME": 304.0,
+        "DUE_DATE": 605.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 29
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 23.0,
+        "READY_TIME": 318.0,
+        "DUE_DATE": 489.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 30
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 565.0,
+        "DUE_DATE": 897.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 31
+      },
+      {
+        "XCOORD": 53.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 14.0,
+        "DUE_DATE": 669.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 32
+      },
+      {
+        "XCOORD": 56.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 20.0,
+        "DUE_DATE": 299.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 33
+      }
+    ]
+  },
+  {
+    "example_name": "RC_207.2",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 249.0,
+        "DUE_DATE": 646.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 281.0,
+        "DUE_DATE": 438.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 272.0,
+        "DUE_DATE": 581.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 236.0,
+        "DUE_DATE": 625.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 470.0,
+        "DUE_DATE": 687.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 33.0,
+        "DUE_DATE": 510.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 166.0,
+        "DUE_DATE": 399.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 359.0,
+        "DUE_DATE": 911.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 35.0,
+        "DUE_DATE": 457.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 39.0,
+        "DUE_DATE": 538.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 214.0,
+        "DUE_DATE": 415.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 359.0,
+        "DUE_DATE": 909.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 38.0,
+        "DUE_DATE": 366.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 109.0,
+        "DUE_DATE": 360.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 50.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 404.0,
+        "DUE_DATE": 829.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 347.0,
+        "DUE_DATE": 566.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 42.0,
+        "DUE_DATE": 466.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 9.0,
+        "DUE_DATE": 532.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 255.0,
+        "DUE_DATE": 436.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 427.0,
+        "DUE_DATE": 913.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 183.0,
+        "DUE_DATE": 400.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 56.0,
+        "READY_TIME": 195.0,
+        "DUE_DATE": 654.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 6.0,
+        "YCOORD": 68.0,
+        "READY_TIME": 258.0,
+        "DUE_DATE": 565.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 47.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 426.0,
+        "DUE_DATE": 942.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 21.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 332.0,
+        "DUE_DATE": 485.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 12.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 365.0,
+        "DUE_DATE": 472.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 651.0,
+        "DUE_DATE": 906.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 54.0,
+        "READY_TIME": 538.0,
+        "DUE_DATE": 705.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      },
+      {
+        "XCOORD": 4.0,
+        "YCOORD": 18.0,
+        "READY_TIME": 546.0,
+        "DUE_DATE": 667.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 29
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 170.0,
+        "DUE_DATE": 565.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 30
+      }
+    ]
+  },
+  {
+    "example_name": "RC_207.3",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 591.0,
+        "DUE_DATE": 874.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 73.0,
+        "DUE_DATE": 350.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 473.0,
+        "DUE_DATE": 588.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 418.0,
+        "DUE_DATE": 913.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 40.0,
+        "DUE_DATE": 390.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 396.0,
+        "DUE_DATE": 905.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 43.0,
+        "DUE_DATE": 712.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 530.0,
+        "DUE_DATE": 703.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 62.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 131.0,
+        "DUE_DATE": 544.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 36.0,
+        "DUE_DATE": 800.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 233.0,
+        "DUE_DATE": 544.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 58.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 207.0,
+        "DUE_DATE": 664.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 33.0,
+        "DUE_DATE": 624.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 549.0,
+        "DUE_DATE": 718.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 62.0,
+        "DUE_DATE": 491.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 37.0,
+        "DUE_DATE": 677.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 435.0,
+        "DUE_DATE": 662.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 284.0,
+        "DUE_DATE": 585.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 568.0,
+        "DUE_DATE": 753.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 421.0,
+        "DUE_DATE": 896.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 230.0,
+        "DUE_DATE": 405.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 41.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 423.0,
+        "DUE_DATE": 828.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 441.0,
+        "DUE_DATE": 902.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 69.0,
+        "READY_TIME": 211.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 55.0,
+        "READY_TIME": 201.0,
+        "DUE_DATE": 400.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 27.0,
+        "DUE_DATE": 382.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 369.0,
+        "DUE_DATE": 460.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 24.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 100.0,
+        "DUE_DATE": 539.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 324.0,
+        "DUE_DATE": 513.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 29
+      },
+      {
+        "XCOORD": 61.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 298.0,
+        "DUE_DATE": 928.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 30
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 48.0,
+        "READY_TIME": 385.0,
+        "DUE_DATE": 518.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 31
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 67.0,
+        "READY_TIME": 262.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 32
+      }
+    ]
+  },
+  {
+    "example_name": "RC_207.4",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 20.0,
+        "DUE_DATE": 497.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 11.0,
+        "DUE_DATE": 570.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 27.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 85.0,
+        "DUE_DATE": 338.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 31.0,
+        "READY_TIME": 19.0,
+        "DUE_DATE": 326.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 109.0,
+        "DUE_DATE": 354.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      }
+    ]
+  },
+  {
+    "example_name": "RC_208.1",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 44.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 218.0,
+        "DUE_DATE": 571.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 85.0,
+        "DUE_DATE": 542.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 391.0,
+        "DUE_DATE": 802.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 45.0,
+        "DUE_DATE": 517.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 229.0,
+        "DUE_DATE": 640.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 45.0,
+        "DUE_DATE": 523.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 38.0,
+        "YCOORD": 15.0,
+        "READY_TIME": 389.0,
+        "DUE_DATE": 914.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 386.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 389.0,
+        "DUE_DATE": 788.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 92.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 55.0,
+        "DUE_DATE": 575.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 90.0,
+        "DUE_DATE": 521.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 87.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 425.0,
+        "DUE_DATE": 898.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 342.0,
+        "DUE_DATE": 751.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 396.0,
+        "DUE_DATE": 904.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 42.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 341.0,
+        "DUE_DATE": 658.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 72.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 351.0,
+        "DUE_DATE": 782.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 161.0,
+        "DUE_DATE": 610.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 50.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 390.0,
+        "DUE_DATE": 843.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 227.0,
+        "DUE_DATE": 686.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 10.0,
+        "READY_TIME": 401.0,
+        "DUE_DATE": 902.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 39.0,
+        "DUE_DATE": 593.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 41.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 404.0,
+        "DUE_DATE": 847.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 64.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 100.0,
+        "DUE_DATE": 555.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 9.0,
+        "DUE_DATE": 510.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 430.0,
+        "DUE_DATE": 913.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 63.0,
+        "DUE_DATE": 520.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 12.0,
+        "READY_TIME": 125.0,
+        "DUE_DATE": 530.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 23.0,
+        "YCOORD": 3.0,
+        "READY_TIME": 390.0,
+        "DUE_DATE": 900.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      },
+      {
+        "XCOORD": 27.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 14.0,
+        "DUE_DATE": 506.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 29
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 29.0,
+        "READY_TIME": 259.0,
+        "DUE_DATE": 650.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 30
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 23.0,
+        "READY_TIME": 198.0,
+        "DUE_DATE": 609.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 31
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 5.0,
+        "READY_TIME": 325.0,
+        "DUE_DATE": 897.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 32
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 42.0,
+        "READY_TIME": 442.0,
+        "DUE_DATE": 937.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 33
+      },
+      {
+        "XCOORD": 53.0,
+        "YCOORD": 43.0,
+        "READY_TIME": 14.0,
+        "DUE_DATE": 581.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 34
+      },
+      {
+        "XCOORD": 56.0,
+        "YCOORD": 37.0,
+        "READY_TIME": 20.0,
+        "DUE_DATE": 539.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 35
+      },
+      {
+        "XCOORD": 4.0,
+        "YCOORD": 18.0,
+        "READY_TIME": 426.0,
+        "DUE_DATE": 787.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 36
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 14.0,
+        "DUE_DATE": 499.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 37
+      }
+    ]
+  },
+  {
+    "example_name": "RC_208.2",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 95.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 57.0,
+        "DUE_DATE": 600.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 90.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 52.0,
+        "DUE_DATE": 536.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 88.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 50.0,
+        "DUE_DATE": 534.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 85.0,
+        "YCOORD": 25.0,
+        "READY_TIME": 51.0,
+        "DUE_DATE": 602.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 67.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 410.0,
+        "DUE_DATE": 905.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 43.0,
+        "DUE_DATE": 617.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 410.0,
+        "DUE_DATE": 823.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 62.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 114.0,
+        "DUE_DATE": 561.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 36.0,
+        "DUE_DATE": 658.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 60.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 191.0,
+        "DUE_DATE": 586.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 58.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 201.0,
+        "DUE_DATE": 670.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 33.0,
+        "DUE_DATE": 568.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 429.0,
+        "DUE_DATE": 838.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 49.0,
+        "DUE_DATE": 504.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 448.0,
+        "DUE_DATE": 873.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 110.0,
+        "DUE_DATE": 525.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 29.0,
+        "DUE_DATE": 548.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 45.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 20.0,
+        "DUE_DATE": 498.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 11.0,
+        "DUE_DATE": 530.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 65.0,
+        "YCOORD": 55.0,
+        "READY_TIME": 81.0,
+        "DUE_DATE": 520.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 63.0,
+        "YCOORD": 65.0,
+        "READY_TIME": 27.0,
+        "DUE_DATE": 622.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 47.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 444.0,
+        "DUE_DATE": 942.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 49.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 249.0,
+        "DUE_DATE": 580.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 31.0,
+        "READY_TIME": 19.0,
+        "DUE_DATE": 566.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 37.0,
+        "YCOORD": 47.0,
+        "READY_TIME": 204.0,
+        "DUE_DATE": 633.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 61.0,
+        "YCOORD": 52.0,
+        "READY_TIME": 373.0,
+        "DUE_DATE": 928.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 57.0,
+        "YCOORD": 48.0,
+        "READY_TIME": 265.0,
+        "DUE_DATE": 638.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 55.0,
+        "YCOORD": 54.0,
+        "READY_TIME": 418.0,
+        "DUE_DATE": 825.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      }
+    ]
+  },
+  {
+    "example_name": "RC_208.3",
+    "customers": [
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 0.0,
+        "DUE_DATE": 960.0,
+        "SERVICE_TIME": 0.0,
+        "CUST_NO": 0
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 388.0,
+        "DUE_DATE": 911.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 1
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 30.0,
+        "DUE_DATE": 546.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 2
+      },
+      {
+        "XCOORD": 22.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 353.0,
+        "DUE_DATE": 708.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 3
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 425.0,
+        "DUE_DATE": 913.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 4
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 85.0,
+        "READY_TIME": 40.0,
+        "DUE_DATE": 630.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 5
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 228.0,
+        "DUE_DATE": 667.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 6
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 75.0,
+        "READY_TIME": 161.0,
+        "DUE_DATE": 558.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 7
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 229.0,
+        "DUE_DATE": 624.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 8
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 213.0,
+        "DUE_DATE": 648.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 9
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 404.0,
+        "DUE_DATE": 753.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 10
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 33.0,
+        "DUE_DATE": 511.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 11
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 46.0,
+        "DUE_DATE": 519.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 12
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 395.0,
+        "DUE_DATE": 911.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 13
+      },
+      {
+        "XCOORD": 5.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 35.0,
+        "DUE_DATE": 697.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 14
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 39.0,
+        "DUE_DATE": 528.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 15
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 40.0,
+        "READY_TIME": 94.0,
+        "DUE_DATE": 535.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 16
+      },
+      {
+        "XCOORD": 0.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 394.0,
+        "DUE_DATE": 909.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 17
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 82.0,
+        "READY_TIME": 37.0,
+        "DUE_DATE": 597.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 18
+      },
+      {
+        "XCOORD": 18.0,
+        "YCOORD": 80.0,
+        "READY_TIME": 315.0,
+        "DUE_DATE": 782.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 19
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 45.0,
+        "READY_TIME": 38.0,
+        "DUE_DATE": 606.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 20
+      },
+      {
+        "XCOORD": 25.0,
+        "YCOORD": 30.0,
+        "READY_TIME": 25.0,
+        "DUE_DATE": 516.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 21
+      },
+      {
+        "XCOORD": 20.0,
+        "YCOORD": 50.0,
+        "READY_TIME": 239.0,
+        "DUE_DATE": 630.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 22
+      },
+      {
+        "XCOORD": 30.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 420.0,
+        "DUE_DATE": 897.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 23
+      },
+      {
+        "XCOORD": 10.0,
+        "YCOORD": 20.0,
+        "READY_TIME": 42.0,
+        "DUE_DATE": 706.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 24
+      },
+      {
+        "XCOORD": 15.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 401.0,
+        "DUE_DATE": 923.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 25
+      },
+      {
+        "XCOORD": 40.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 436.0,
+        "DUE_DATE": 907.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 26
+      },
+      {
+        "XCOORD": 35.0,
+        "YCOORD": 69.0,
+        "READY_TIME": 330.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 27
+      },
+      {
+        "XCOORD": 2.0,
+        "YCOORD": 60.0,
+        "READY_TIME": 135.0,
+        "DUE_DATE": 556.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 28
+      },
+      {
+        "XCOORD": 8.0,
+        "YCOORD": 56.0,
+        "READY_TIME": 190.0,
+        "DUE_DATE": 659.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 29
+      },
+      {
+        "XCOORD": 6.0,
+        "YCOORD": 68.0,
+        "READY_TIME": 215.0,
+        "DUE_DATE": 608.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 30
+      },
+      {
+        "XCOORD": 21.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 212.0,
+        "DUE_DATE": 605.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 31
+      },
+      {
+        "XCOORD": 12.0,
+        "YCOORD": 24.0,
+        "READY_TIME": 272.0,
+        "DUE_DATE": 565.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 32
+      },
+      {
+        "XCOORD": 24.0,
+        "YCOORD": 58.0,
+        "READY_TIME": 90.0,
+        "DUE_DATE": 549.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 33
+      },
+      {
+        "XCOORD": 26.0,
+        "YCOORD": 35.0,
+        "READY_TIME": 149.0,
+        "DUE_DATE": 586.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 34
+      },
+      {
+        "XCOORD": 31.0,
+        "YCOORD": 67.0,
+        "READY_TIME": 356.0,
+        "DUE_DATE": 930.0,
+        "SERVICE_TIME": 10.0,
+        "CUST_NO": 35
+      }
+    ]
+  }
+]
